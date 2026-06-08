@@ -10,11 +10,15 @@ public class Main {
             short height =200;
             int equator = 40075;
             long distanceToMoon = 384400L;
+            float square = 154.17f;
+            double lightSpeed = 1079252848.8;
 
             System.out.println("Значение переменной с типом byte=  " + length);
             System.out.println("Значение переменной с типом short=  " + height);
             System.out.println("Значение переменной с типом int=  " + equator);
             System.out.println("Значение переменной с типом long=  " + distanceToMoon);
+            System.out.println("Значение переменной с типом float=  " + square);
+            System.out.println("Значение переменной с типом double=  " + lightSpeed);
 
         System.out.println("Задача 2");
 
@@ -86,8 +90,8 @@ public class Main {
 
             int allBananaWeight = quantityBanana * weightBanana;
             int allMilkWeight = (quantityMilk * weightMilk) / 100;
-            int allIceCreamWeight = quantityIceCream + weightIceCream;
-            int allEggWeight = quantityEgg + weightEgg;
+            int allIceCreamWeight = quantityIceCream * weightIceCream;
+            int allEggWeight = quantityEgg * weightEgg;
 
             int totalWeightBreakfast = allBananaWeight + allMilkWeight + allIceCreamWeight + allEggWeight;
             float koeffKg = 0.001f;
@@ -108,7 +112,8 @@ public class Main {
             int weightLossFirst = excessWeightGr / weightPerDayFirst;
             int weightLossSecond = excessWeightGr / weightPerDaySecond;
 
-            int averagePerDay = (weightPerDayFirst + weightPerDaySecond) / 2;
+            byte numberOfValues = 2;
+            int averagePerDay = (weightPerDayFirst + weightPerDaySecond) / numberOfValues;
             int weightLossAverage = excessWeightGr / averagePerDay;
 
             System.out.println("При потере веса 250 грамм в день, результат будет достигнут через " + weightLossFirst + " дней");
@@ -127,9 +132,10 @@ public class Main {
              float newSalaryDenis = salaryDenis + salaryDenis * koeff;
              float newSalaryCristin = salaryCristin + salaryCristin * koeff;
 
-             float differenceMasha = newSalaryMasha % salaryMasha;
-             float differenceDenis = newSalaryDenis % salaryDenis;
-             float differenceCristine = newSalaryCristin % salaryCristin;
+             byte numberOfMonths = 12;
+             float differenceMasha = (newSalaryMasha * numberOfMonths) - (salaryMasha * numberOfMonths);
+             float differenceDenis = (newSalaryDenis * numberOfMonths) - (salaryDenis * numberOfMonths);
+             float differenceCristine = (newSalaryCristin * numberOfMonths) - (salaryCristin * numberOfMonths);
 
              System.out.println("Маша теперь получает " + newSalaryMasha + " рублей. Годовой доход вырос на " + differenceMasha);
              System.out.println("Денис теперь получает " + newSalaryDenis + " рублей. Годовой доход вырос на " + differenceDenis);
